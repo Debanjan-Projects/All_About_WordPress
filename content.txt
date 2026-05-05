@@ -1,0 +1,253 @@
+wordpress full learning ....
+
+WordPress is a popular Content Management System (CMS)—a tool that lets you create and manage dynamic  websites without needing deep coding knowledge.
+
+It’s developed by the open-source community and powered mainly by PHP and MySQL.
+
+
+----wordpress is a free and open source content management syatem written in php and paired with a MySQL or MariaDB database.Features include  a pluhggin architecture and a template system , referred to within wordPress as themes.
+
+
+
+
+
+🔹 What WordPress actually does
+
+Think of WordPress like a ready-made website engine. Instead of coding everything from scratch, you:
+
+Install WordPress
+Choose a design (theme)
+Add features (plugins)
+Create content (pages, posts)
+
+
+
+🔹 Why we use WordPress
+1. No heavy coding required
+
+You can build a full website using drag-and-drop or simple settings.
+
+2. Fast development
+
+Creating a website with WordPress is much faster than building from scratch using HTML, CSS, and JS.
+
+3. Huge theme & plugin ecosystem
+Themes → design your site
+Plugins → add features like:
+contact forms
+SEO tools
+payment systems
+security
+
+Example: You can install a plugin and instantly turn your site into an e-commerce store.
+
+4. SEO-friendly
+
+WordPress is optimized for search engines and works well with SEO plugins.
+
+5. Flexible
+
+You can build almost anything:
+
+Blog
+Portfolio
+Business website
+E-commerce store
+Learning platform
+6. Easy content management
+
+You can easily:
+
+Add/edit pages
+Upload images/videos
+Manage users
+
+🔹 Real-life example
+
+Instead of coding a full website manually:
+
+With HTML/CSS/JS → takes weeks
+With WordPress → can be done in hours/days
+
+🔹 Simple summary
+
+👉 WordPress = Tool to build websites easily, quickly, and without much coding
+
+
+
+
+1.what is cms ...
+
+A CMS (Content Management System) is software that lets you create, manage, and update website content without writing code.
+
+🔹 Simple meaning
+
+👉 CMS = Tool to manage website content easily
+
+Instead of coding pages manually using HTML, you can:
+
+write content like a document
+upload images/videos
+publish pages with one click
+
+🔹 How it works (basic idea)
+
+A CMS has two main parts:
+
+Frontend → what users see (your website design)
+Backend (Admin Panel) → where you control everything
+
+You log in to the admin panel, make changes, and the CMS updates your site automatically.
+
+🔹 Example
+
+A very popular CMS is WordPress.
+
+Using it, you can:
+
+create blog posts
+design pages
+install plugins for extra features
+
+🔹 Why CMS is used
+1. No coding needed
+
+Even beginners can build websites.
+
+2. Easy updates
+
+You can edit content anytime without touching code.
+
+3. Saves time
+
+Much faster than building everything from scratch.
+
+4. Team-friendly
+
+Multiple users can manage the website.
+
+
+🔹 Types of CMS
+Traditional CMS (like WordPress)
+Headless CMS (used with modern frontend frameworks like React)
+🔹 Simple analogy
+
+
+Think of CMS like Microsoft Word for websites
+👉 You focus on writing and design, not technical coding.
+
+
+Types ...
+1.wordpress
+2.joomla
+3.magento
+
+
+//wordpress mein hun mog without code , hum log website design kar sakte hian .
+
+//wordpress ak cms ka part hain ,, jho top most demand mein hain , jishke through hum log dynamic website bana sakte hain ..
+
+
+
+
+__________________________________________________________________
+server installation process .
+and setup the wordpress .
+
+1.install xampp server
+
+2.install wordpress on localhost.
+
+Create(MySQL) db
+wordpress download
+put wordpress in htdocs
+how to install wordpress in localhost
+
+
+
+//wordpress download karneke bad jahapar , xampp download hain udhar ehh ohh zip file lehhh jana padega .
+
+
+_________________________________________________________
+jabbhi ak neya project create karna hian ehh steps follow karana hain , or wordpress download and then copy and paste in the htdocs folder .
+
+________________________________________
+
+admin site  open - wp-admin
+you have to put the admin dashboard details  , that which are already declare prev at the site .
+use the same pass and the same email here  .for reach the dashboard , 
+and always , webite have two side one side is for admin , and one is for the all user .
+
+so use of this we can , crete a website by using wordpress .
+
+___________________________________________________
+
+
+//Admin Dashbord , DEtails .
+dashboard hame default key adeta hain .
+
+menubar ...
+
+1.updates ..
+jho theme or pulgings hum lok use kar rehe hain , agar ushke related koi nbhi update ahh jaye tho ohh ham logo ko show karate hain .
+
+2.post .
+post mein , category , all posts , add post , and tags also , here we can declare.
+
+wordpress jab aya tha blogin ka concept leeke hi aya tha,ki edhar , hum log vlogin kii concept use kar sakte hian , or vlog ki website bana sakte hain , 
+
+post ak blog hain , jaha blog ko configure hi karke deta hain .
+
+post mein ham log , post ko , update , edit delete , and view all kind of things akr sakte hain .
+
+post ak bana houya module hain .
+
+3.media 
+project mein kon kon shi image use hoya hain .
+library ,
+add
+
+4.pages 
+apna website mein kinti page rehega ,
+
+5.comment
+post meiin koi bhi commnet aye tho ohh ahh jayega ..
+
+6.appearance
+edhar ,
+ 
+them-new theme activate kar sakte hian ..
+
+customize-
+
+widgets-
+
+Menus-
+
+Theme Editor- 
+
+website ka kish type ki theme rakhna hain ..
+
+7.plugings
+
+//extra features update karneke , liye , hum log , extra pulgings download  karenge and ohh use karenge ..
+
+8.Users
+website mein kintne user hain , 
+
+sabhi user ka profil echnage kar sakte hian , email , password d, details change kar sakte hian .
+user ki role bhi define reheat hain , jishki upar base karke , ham log user ko define kar sakte hian .
+
+9.tools.
+
+import , and export functionality here  we can use.
+
+10.
+settings .
+
+
+
+
+
+
+
